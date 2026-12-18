@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-pa4qSTShbH8ClA2FrXL82urNI2jVXW6/VI8X9HgvhYg=' 'sha256-D0Mri4PUD0ZXPrB4uptU7UBhYJH1hhM9pcD7bNJCO7c='; style-src 'unsafe-inline'; img-src data:; connect-src 'self'; frame-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="theme-color" content="#151519"><title>Open Frame · Sign in</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#151519;color:#faf9f6;font:16px -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+main{display:grid;min-height:100vh;min-height:100dvh;place-items:center;padding:22px;background:radial-gradient(ellipse at 50% 0,#303039,transparent 64%)}
+form{width:min(100%,365px);padding:30px 25px;border-radius:22px;background:#222228;border:1px solid #404049;box-shadow:0 18px 70px #0004}
+header{display:flex;align-items:center;gap:12px;font-weight:650;font-size:19px;letter-spacing:-.6px}i{width:30px;height:30px;border:4px solid #fffbec;border-radius:8px;position:relative}i:after{content:"";display:block;background:#ff584c;width:10px;height:10px;border-radius:4px;position:absolute;right:-6px;top:-6px;box-shadow:0 0 0 2px #222228}
+h1{font-size:28px;letter-spacing:-1px;margin:36px 0 10px}p,small{font-size:14px;color:#c0c0cb;line-height:1.5}p{margin:0 0 22px}
+label{font-size:14px;font-weight:600}input,button{background:#131316;color:white;display:block;width:100%;font:inherit;border:1px solid #62626c;border-radius:11px;padding:15px;margin:9px 0 14px;min-width:0}
+input:focus-visible,button:focus-visible{outline:3px solid #ffa78b}button{background:#ff6454;color:#1b1310;border:none;font-weight:700;cursor:pointer}button:disabled{opacity:.65}#msg{color:#ffb0a6}small{display:block;font-size:12px;text-align:center}iframe{display:block;width:100%;height:100vh;height:100dvh;border:none;background:#f6f6f4}#bar{display:flex;align-items:center;justify-content:space-between;padding:calc(4px + env(safe-area-inset-top)) 16px 4px;font-size:12px;color:#dbdbe2}#bar button{margin:0;width:auto;padding:9px 15px;font-size:13px;background:#36363e;color:white}
+[hidden]{display:none!important}#inside{height:100vh;height:100dvh;display:flex;flex-direction:column}#inside iframe{flex:1;min-height:0}
+</style></head><body>
+<main id="gate"><form id="unlock"><header><i></i>Open Frame</header><h1>Unlock dashboard</h1><p>Enter your password to decrypt the dashboard on this device.</p>
+<input type="text" name="username" autocomplete="username" value="Open Frame" hidden>
+<label for="pass">Password</label><input type="password" id="pass" autocomplete="current-password" required autocapitalize="none" spellcheck="false">
+<button id="go">Unlock →</button><div id="msg" role="status"></div><small>Your password stays on this device.</small></form></main>
+<div id="inside" hidden><div id="bar"><span id="state">Private session</span><button id="lock">Lock</button></div></div>
+<script src="unlock.js" integrity="sha256-pa4qSTShbH8ClA2FrXL82urNI2jVXW6/VI8X9HgvhYg="></script></body></html>
